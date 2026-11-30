@@ -72,7 +72,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Install dependencies (cached)
-        uses: awalsh128/cache-apt-pkgs-action@v1
+        uses: awalsh128/cache-apt-pkgs-action@v2
         with:
           packages: build-essential check libsubunit-dev lcov gcovr
           version: 1.0
@@ -148,7 +148,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Install dependencies (cached)
-        uses: awalsh128/cache-apt-pkgs-action@v1
+        uses: awalsh128/cache-apt-pkgs-action@v2
         with:
           packages: build-essential check libsubunit-dev lcov gcovr
           version: 1.0
@@ -194,7 +194,7 @@ jobs:
           modules: 'qtmultimedia'
           cache: true
       - name: Install build deps (cached)
-        uses: awalsh128/cache-apt-pkgs-action@v1
+        uses: awalsh128/cache-apt-pkgs-action@v2
         with:
           packages: build-essential xvfb libgl1-mesa-dev libglu1-mesa-dev check libsubunit-dev
           version: 1.0

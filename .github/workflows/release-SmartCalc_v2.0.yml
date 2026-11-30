@@ -65,7 +65,7 @@ jobs:
       # ---------- Linux ----------
       - name: Linux — build deps (cached)
         if: matrix.target == 'linux'
-        uses: awalsh128/cache-apt-pkgs-action@v1
+        uses: awalsh128/cache-apt-pkgs-action@v2
         with:
           packages: build-essential xvfb libgl1-mesa-dev libglu1-mesa-dev libgtest-dev googletest libfuse2
           version: 1.0
